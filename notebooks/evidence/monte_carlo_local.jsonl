@@ -1,0 +1,23 @@
+{"chunk_size": 125000, "event": "simulation_started", "n_tasks": 16, "pid": 3004, "samples": 2000000, "timestamp": 1797885928.499033, "workers": 4}
+{"event": "async_monitor", "pid": 3004, "task_id": 0, "timestamp": 1797885928.5311477}
+{"event": "async_monitor", "pid": 3004, "task_id": 1, "timestamp": 1797885928.5335245}
+{"event": "async_monitor", "pid": 3004, "task_id": 2, "timestamp": 1797885928.5359182}
+{"event": "async_monitor", "pid": 3004, "task_id": 3, "timestamp": 1797885928.5383987}
+{"event": "async_monitor", "pid": 3004, "task_id": 4, "timestamp": 1797885928.5514612}
+{"event": "async_monitor", "pid": 3004, "task_id": 5, "timestamp": 1797885928.554146}
+{"event": "async_monitor", "pid": 3004, "task_id": 6, "timestamp": 1797885928.5579758}
+{"event": "async_monitor", "pid": 3004, "task_id": 7, "timestamp": 1797885928.584977}
+{"event": "async_monitor", "pid": 3004, "task_id": 8, "timestamp": 1797885928.5870576}
+{"event": "async_monitor", "pid": 3004, "task_id": 9, "timestamp": 1797885928.5897293}
+{"event": "async_monitor", "pid": 3004, "task_id": 10, "timestamp": 1797885928.5924315}
+{"event": "async_monitor", "pid": 3004, "task_id": 11, "timestamp": 1797885928.5950067}
+{"event": "async_monitor", "pid": 3004, "task_id": 12, "timestamp": 1797885928.5975592}
+{"event": "async_monitor", "pid": 3004, "task_id": 13, "timestamp": 1797885928.5993774}
+{"event": "async_monitor", "pid": 3004, "task_id": 14, "timestamp": 1797885928.6011062}
+{"event": "async_monitor", "pid": 3004, "task_id": 15, "timestamp": 1797885928.6028452}
+{"event": "async_monitor", "pid": 3004, "task_id": 16, "timestamp": 1797885928.6051822}
+{"event": "async_monitor", "pid": 3004, "task_id": 17, "timestamp": 1797885928.6075773}
+{"event": "async_monitor", "pid": 3004, "task_id": 18, "timestamp": 1797885928.609941}
+{"event": "async_monitor", "pid": 3004, "task_id": 19, "timestamp": 1797885928.611798}
+{"completed_samples": 2000000, "event": "progress", "hits": 1570371, "pid": 3004, "timestamp": 1797885929.4488645}
+{"elapsed_seconds": 0.9510688000009395, "estimate": 3.140742, "event": "simulation_finished", "pid": 3004, "timestamp": 1797885929.4497724}
