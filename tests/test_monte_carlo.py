@@ -1,0 +1,29 @@
+from pathlib import Path
+
+import pytest
+
+from assessment.monte_carlo import run_parallel, run_serial
+
+
+def test_serial_is_deterministic() -> None:
+    first = run_serial(10_000)
+    second = run_serial(10_000)
+    assert first.hits == second.hits
+    assert first.estimate == second.estimate
+
+
+def test_parallel_writes_log_and_counts_samples(tmp_path: Path) -> None:
+    log = tmp_path / "run.jsonl"
+    result = run_parallel(2_000, 2, 4, 500, log, monitor_tasks=20)
+    assert result.samples == 2_000
+    assert 0.0 < result.estimate < 4.0
+    assert log.exists()
+    assert "simulation_finished" in log.read_text(encoding="utf-8")
+
+
+def test_invalid_configuration() -> None:
+    with pytest.raises(ValueError):
+        run_serial(0)
+    with pytest.raises(ValueError):
+        run_parallel(100, 0, 1, 100, Path("unused.jsonl"))
+
