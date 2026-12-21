@@ -1,5 +1,7 @@
 # AT — Linux Systems and Parallelism
 
+[![CI](https://github.com/leonardo-muniz/computer-science-infnet/actions/workflows/ci.yml/badge.svg?branch=dr2-at)](https://github.com/leonardo-muniz/computer-science-infnet/actions/workflows/ci.yml)
+
 ## Overview
 
 This repository contains the implementation and technical documentation for the activities proposed in the Linux Systems and Parallelism assessment.
