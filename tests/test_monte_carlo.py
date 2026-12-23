@@ -1,8 +1,20 @@
+import subprocess
+import sys
 from pathlib import Path
 
 import pytest
 
 from assessment.monte_carlo import run_parallel, run_serial
+
+
+def test_module_entrypoint_runs() -> None:
+    result = subprocess.run(
+        [sys.executable, "-m", "assessment", "--mode", "serial", "--samples", "100"],
+        capture_output=True,
+        check=True,
+        text=True,
+    )
+    assert '"mode": "serial"' in result.stdout
 
 
 def test_serial_is_deterministic() -> None:
