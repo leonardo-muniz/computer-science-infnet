@@ -1,0 +1,4 @@
+captured_at=2026-12-23T00:45:09-03:00
+host_uname=Linux DESKTOP-J190I45 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026 x86_64 GNU/Linux
+docker_version=29.10.2
+docker_info=Docker Desktop / x86_64

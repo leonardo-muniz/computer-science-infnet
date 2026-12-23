@@ -1,0 +1,93 @@
+
+[2026-12-23T00:45:29-03:00]
+PID                 PPID                STAT                %CPU                %MEM                COMMAND             COMMAND
+1891                1868                Rs                  67.8                0.2                 python              python -m assessment.evidence --output-dir /evidence --samples 20000000 --workers 4 --n-tasks 64 --chunk-size 312500
+
+[2026-12-23T00:45:30-03:00]
+PID                 PPID                STAT                %CPU                %MEM                COMMAND             COMMAND
+1891                1868                Rs                  78.1                0.5                 python              python -m assessment.evidence --output-dir /evidence --samples 20000000 --workers 4 --n-tasks 64 --chunk-size 312500
+
+[2026-12-23T00:45:31-03:00]
+PID                 PPID                STAT                %CPU                %MEM                COMMAND             COMMAND
+1891                1868                Rs                  82.1                0.5                 python              python -m assessment.evidence --output-dir /evidence --samples 20000000 --workers 4 --n-tasks 64 --chunk-size 312500
+
+[2026-12-23T00:45:31-03:00]
+PID                 PPID                STAT                %CPU                %MEM                COMMAND             COMMAND
+1891                1868                Rs                  84.9                0.5                 python              python -m assessment.evidence --output-dir /evidence --samples 20000000 --workers 4 --n-tasks 64 --chunk-size 312500
+
+[2026-12-23T00:45:31-03:00]
+PID                 PPID                STAT                %CPU                %MEM                COMMAND             COMMAND
+1891                1868                Rs                  87.1                0.5                 python              python -m assessment.evidence --output-dir /evidence --samples 20000000 --workers 4 --n-tasks 64 --chunk-size 312500
+
+[2026-12-23T00:45:33-03:00]
+PID                 PPID                STAT                %CPU                %MEM                COMMAND             COMMAND
+1891                1868                Rs                  91.2                0.5                 python              python -m assessment.evidence --output-dir /evidence --samples 20000000 --workers 4 --n-tasks 64 --chunk-size 312500
+
+[2026-12-23T00:45:33-03:00]
+PID                 PPID                STAT                %CPU                %MEM                COMMAND             COMMAND
+1891                1868                Rs                  92.0                0.5                 python              python -m assessment.evidence --output-dir /evidence --samples 20000000 --workers 4 --n-tasks 64 --chunk-size 312500
+
+[2026-12-23T00:45:34-03:00]
+PID                 PPID                STAT                %CPU                %MEM                COMMAND             COMMAND
+1891                1868                Rs                  92.5                0.5                 python              python -m assessment.evidence --output-dir /evidence --samples 20000000 --workers 4 --n-tasks 64 --chunk-size 312500
+
+[2026-12-23T00:45:34-03:00]
+PID                 PPID                STAT                %CPU                %MEM                COMMAND             COMMAND
+1891                1868                Rs                  93.2                0.5                 python              python -m assessment.evidence --output-dir /evidence --samples 20000000 --workers 4 --n-tasks 64 --chunk-size 312500
+
+[2026-12-23T00:45:35-03:00]
+PID                 PPID                STAT                %CPU                %MEM                COMMAND             COMMAND
+1891                1868                Rs                  94.6                0.5                 python              python -m assessment.evidence --output-dir /evidence --samples 20000000 --workers 4 --n-tasks 64 --chunk-size 312500
+
+[2026-12-23T00:45:36-03:00]
+PID                 PPID                STAT                %CPU                %MEM                COMMAND             COMMAND
+1891                1868                Rs                  94.9                0.5                 python              python -m assessment.evidence --output-dir /evidence --samples 20000000 --workers 4 --n-tasks 64 --chunk-size 312500
+
+[2026-12-23T00:45:36-03:00]
+PID                 PPID                STAT                %CPU                %MEM                COMMAND             COMMAND
+1891                1868                Rs                  95.2                0.5                 python              python -m assessment.evidence --output-dir /evidence --samples 20000000 --workers 4 --n-tasks 64 --chunk-size 312500
+
+[2026-12-23T00:45:37-03:00]
+PID                 PPID                STAT                %CPU                %MEM                COMMAND             COMMAND
+1891                1868                Ssl                 93.7                0.5                 python              python -m assessment.evidence --output-dir /evidence --samples 20000000 --workers 4 --n-tasks 64 --chunk-size 312500
+2002                1891                R                   87.5                0.2                 python              /usr/local/bin/python -B -c from multiprocessing.resource_tracker import main;main(10)
+2003                1891                R                   100                 0.2                 python              /usr/local/bin/python -B -c from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=11, pipe_handle=13) --multiprocessing-fork
+2004                1891                R                   93.3                0.2                 python              /usr/local/bin/python -B -c from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=11, pipe_handle=15) --multiprocessing-fork
+2005                1891                R                   93.3                0.2                 python              /usr/local/bin/python -B -c from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=11, pipe_handle=17) --multiprocessing-fork
+2006                1891                R                   93.3                0.2                 python              /usr/local/bin/python -B -c from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=11, pipe_handle=19) --multiprocessing-fork
+
+[2026-12-23T00:45:38-03:00]
+PID                 PPID                STAT                %CPU                %MEM                COMMAND             COMMAND
+1891                1868                Ssl                 78.8                0.5                 python              python -m assessment.evidence --output-dir /evidence --samples 20000000 --workers 4 --n-tasks 64 --chunk-size 312500
+2002                1891                S                   18.8                0.3                 python              /usr/local/bin/python -B -c from multiprocessing.resource_tracker import main;main(10)
+2003                1891                R                   95.4                0.5                 python              /usr/local/bin/python -B -c from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=11, pipe_handle=13) --multiprocessing-fork
+2004                1891                R                   93.6                0.5                 python              /usr/local/bin/python -B -c from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=11, pipe_handle=15) --multiprocessing-fork
+2005                1891                R                   93.6                0.5                 python              /usr/local/bin/python -B -c from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=11, pipe_handle=17) --multiprocessing-fork
+2006                1891                R                   94.2                0.5                 python              /usr/local/bin/python -B -c from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=11, pipe_handle=19) --multiprocessing-fork
+
+[2026-12-23T00:45:39-03:00]
+PID                 PPID                STAT                %CPU                %MEM                COMMAND             COMMAND
+1891                1868                Ssl                 75.6                0.5                 python              python -m assessment.evidence --output-dir /evidence --samples 20000000 --workers 4 --n-tasks 64 --chunk-size 312500
+2002                1891                S                   15.1                0.3                 python              /usr/local/bin/python -B -c from multiprocessing.resource_tracker import main;main(10)
+2003                1891                R                   95.8                0.5                 python              /usr/local/bin/python -B -c from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=11, pipe_handle=13) --multiprocessing-fork
+2004                1891                R                   94.9                0.5                 python              /usr/local/bin/python -B -c from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=11, pipe_handle=15) --multiprocessing-fork
+2005                1891                R                   94.9                0.5                 python              /usr/local/bin/python -B -c from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=11, pipe_handle=17) --multiprocessing-fork
+2006                1891                R                   94.9                0.5                 python              /usr/local/bin/python -B -c from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=11, pipe_handle=19) --multiprocessing-fork
+
+[2026-12-23T00:45:39-03:00]
+PID                 PPID                STAT                %CPU                %MEM                COMMAND             COMMAND
+1891                1868                Ssl                 73.0                0.5                 python              python -m assessment.evidence --output-dir /evidence --samples 20000000 --workers 4 --n-tasks 64 --chunk-size 312500
+2002                1891                S                   12.7                0.3                 python              /usr/local/bin/python -B -c from multiprocessing.resource_tracker import main;main(10)
+2003                1891                R                   96.1                0.5                 python              /usr/local/bin/python -B -c from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=11, pipe_handle=13) --multiprocessing-fork
+2004                1891                R                   95.7                0.5                 python              /usr/local/bin/python -B -c from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=11, pipe_handle=15) --multiprocessing-fork
+2005                1891                R                   95.3                0.5                 python              /usr/local/bin/python -B -c from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=11, pipe_handle=17) --multiprocessing-fork
+2006                1891                R                   95.3                0.5                 python              /usr/local/bin/python -B -c from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=11, pipe_handle=19) --multiprocessing-fork
+
+[2026-12-23T00:45:39-03:00]
+PID                 PPID                STAT                %CPU                %MEM                COMMAND             COMMAND
+1891                1868                Ssl                 70.5                0.5                 python              python -m assessment.evidence --output-dir /evidence --samples 20000000 --workers 4 --n-tasks 64 --chunk-size 312500
+2002                1891                S                   11.0                0.3                 python              /usr/local/bin/python -B -c from multiprocessing.resource_tracker import main;main(10)
+2003                1891                R                   96.6                0.5                 python              /usr/local/bin/python -B -c from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=11, pipe_handle=13) --multiprocessing-fork
+2004                1891                R                   95.9                0.5                 python              /usr/local/bin/python -B -c from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=11, pipe_handle=15) --multiprocessing-fork
+2005                1891                R                   95.6                0.5                 python              /usr/local/bin/python -B -c from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=11, pipe_handle=17) --multiprocessing-fork
+2006                1891                R                   95.9                0.5                 python              /usr/local/bin/python -B -c from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=11, pipe_handle=19) --multiprocessing-fork

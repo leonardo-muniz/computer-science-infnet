@@ -1,0 +1,86 @@
+{"chunk_size": 312500, "event": "simulation_started", "n_tasks": 64, "pid": 1, "samples": 20000000, "timestamp": 1797997537.004068, "workers": 4}
+{"event": "async_monitor", "pid": 1, "task_id": 0, "timestamp": 1797997537.0179827}
+{"event": "async_monitor", "pid": 1, "task_id": 1, "timestamp": 1797997537.018426}
+{"event": "async_monitor", "pid": 1, "task_id": 2, "timestamp": 1797997537.0225558}
+{"event": "async_monitor", "pid": 1, "task_id": 3, "timestamp": 1797997537.0310526}
+{"event": "async_monitor", "pid": 1, "task_id": 4, "timestamp": 1797997537.033237}
+{"event": "async_monitor", "pid": 1, "task_id": 5, "timestamp": 1797997537.0338194}
+{"event": "async_monitor", "pid": 1, "task_id": 6, "timestamp": 1797997537.0341833}
+{"event": "async_monitor", "pid": 1, "task_id": 7, "timestamp": 1797997537.03809}
+{"event": "async_monitor", "pid": 1, "task_id": 8, "timestamp": 1797997537.0387561}
+{"event": "async_monitor", "pid": 1, "task_id": 9, "timestamp": 1797997537.0391002}
+{"event": "async_monitor", "pid": 1, "task_id": 10, "timestamp": 1797997537.0495012}
+{"event": "async_monitor", "pid": 1, "task_id": 11, "timestamp": 1797997537.0501604}
+{"event": "async_monitor", "pid": 1, "task_id": 12, "timestamp": 1797997537.0505157}
+{"event": "async_monitor", "pid": 1, "task_id": 13, "timestamp": 1797997537.050836}
+{"event": "async_monitor", "pid": 1, "task_id": 14, "timestamp": 1797997537.0546324}
+{"event": "async_monitor", "pid": 1, "task_id": 15, "timestamp": 1797997537.0550795}
+{"event": "async_monitor", "pid": 1, "task_id": 16, "timestamp": 1797997537.0573144}
+{"event": "async_monitor", "pid": 1, "task_id": 17, "timestamp": 1797997537.0581338}
+{"event": "async_monitor", "pid": 1, "task_id": 18, "timestamp": 1797997537.0582838}
+{"event": "async_monitor", "pid": 1, "task_id": 19, "timestamp": 1797997537.0583506}
+{"completed_samples": 312500, "event": "progress", "hits": 245381, "pid": 1, "timestamp": 1797997538.2030928, "total_samples": 20000000}
+{"completed_samples": 625000, "event": "progress", "hits": 490892, "pid": 1, "timestamp": 1797997538.2243245, "total_samples": 20000000}
+{"completed_samples": 937500, "event": "progress", "hits": 736138, "pid": 1, "timestamp": 1797997538.2395988, "total_samples": 20000000}
+{"completed_samples": 1250000, "event": "progress", "hits": 981284, "pid": 1, "timestamp": 1797997538.243002, "total_samples": 20000000}
+{"completed_samples": 1562500, "event": "progress", "hits": 1226596, "pid": 1, "timestamp": 1797997538.4200213, "total_samples": 20000000}
+{"completed_samples": 1875000, "event": "progress", "hits": 1472241, "pid": 1, "timestamp": 1797997538.4487658, "total_samples": 20000000}
+{"completed_samples": 2187500, "event": "progress", "hits": 1717503, "pid": 1, "timestamp": 1797997538.4542236, "total_samples": 20000000}
+{"completed_samples": 2500000, "event": "progress", "hits": 1963043, "pid": 1, "timestamp": 1797997538.468577, "total_samples": 20000000}
+{"completed_samples": 2812500, "event": "progress", "hits": 2208454, "pid": 1, "timestamp": 1797997538.571038, "total_samples": 20000000}
+{"completed_samples": 3125000, "event": "progress", "hits": 2454014, "pid": 1, "timestamp": 1797997538.5935252, "total_samples": 20000000}
+{"completed_samples": 3437500, "event": "progress", "hits": 2699169, "pid": 1, "timestamp": 1797997538.6300423, "total_samples": 20000000}
+{"completed_samples": 3750000, "event": "progress", "hits": 2944519, "pid": 1, "timestamp": 1797997538.668809, "total_samples": 20000000}
+{"completed_samples": 4062500, "event": "progress", "hits": 3190015, "pid": 1, "timestamp": 1797997538.8143184, "total_samples": 20000000}
+{"completed_samples": 4375000, "event": "progress", "hits": 3435211, "pid": 1, "timestamp": 1797997538.841293, "total_samples": 20000000}
+{"completed_samples": 4687500, "event": "progress", "hits": 3680625, "pid": 1, "timestamp": 1797997538.873664, "total_samples": 20000000}
+{"completed_samples": 5000000, "event": "progress", "hits": 3925894, "pid": 1, "timestamp": 1797997538.8877673, "total_samples": 20000000}
+{"completed_samples": 5312500, "event": "progress", "hits": 4171235, "pid": 1, "timestamp": 1797997539.0124803, "total_samples": 20000000}
+{"completed_samples": 5625000, "event": "progress", "hits": 4416893, "pid": 1, "timestamp": 1797997539.0538876, "total_samples": 20000000}
+{"completed_samples": 5937500, "event": "progress", "hits": 4662394, "pid": 1, "timestamp": 1797997539.0678928, "total_samples": 20000000}
+{"completed_samples": 6250000, "event": "progress", "hits": 4907894, "pid": 1, "timestamp": 1797997539.0934474, "total_samples": 20000000}
+{"completed_samples": 6562500, "event": "progress", "hits": 5153311, "pid": 1, "timestamp": 1797997539.1988423, "total_samples": 20000000}
+{"completed_samples": 6875000, "event": "progress", "hits": 5398614, "pid": 1, "timestamp": 1797997539.2311313, "total_samples": 20000000}
+{"completed_samples": 7187500, "event": "progress", "hits": 5643959, "pid": 1, "timestamp": 1797997539.2418199, "total_samples": 20000000}
+{"completed_samples": 7500000, "event": "progress", "hits": 5889524, "pid": 1, "timestamp": 1797997539.2752619, "total_samples": 20000000}
+{"completed_samples": 7812500, "event": "progress", "hits": 6135011, "pid": 1, "timestamp": 1797997539.3494904, "total_samples": 20000000}
+{"completed_samples": 8125000, "event": "progress", "hits": 6380577, "pid": 1, "timestamp": 1797997539.3912256, "total_samples": 20000000}
+{"completed_samples": 8437500, "event": "progress", "hits": 6626208, "pid": 1, "timestamp": 1797997539.391967, "total_samples": 20000000}
+{"completed_samples": 8750000, "event": "progress", "hits": 6871962, "pid": 1, "timestamp": 1797997539.4067428, "total_samples": 20000000}
+{"completed_samples": 9062500, "event": "progress", "hits": 7117217, "pid": 1, "timestamp": 1797997539.4985201, "total_samples": 20000000}
+{"completed_samples": 9375000, "event": "progress", "hits": 7362551, "pid": 1, "timestamp": 1797997539.525638, "total_samples": 20000000}
+{"completed_samples": 9687500, "event": "progress", "hits": 7607769, "pid": 1, "timestamp": 1797997539.5327988, "total_samples": 20000000}
+{"completed_samples": 10000000, "event": "progress", "hits": 7853084, "pid": 1, "timestamp": 1797997539.568687, "total_samples": 20000000}
+{"completed_samples": 10312500, "event": "progress", "hits": 8098411, "pid": 1, "timestamp": 1797997539.664101, "total_samples": 20000000}
+{"completed_samples": 10625000, "event": "progress", "hits": 8343957, "pid": 1, "timestamp": 1797997539.6835365, "total_samples": 20000000}
+{"completed_samples": 10937500, "event": "progress", "hits": 8589269, "pid": 1, "timestamp": 1797997539.693351, "total_samples": 20000000}
+{"completed_samples": 11250000, "event": "progress", "hits": 8834875, "pid": 1, "timestamp": 1797997539.7390306, "total_samples": 20000000}
+{"completed_samples": 11562500, "event": "progress", "hits": 9080238, "pid": 1, "timestamp": 1797997539.7918053, "total_samples": 20000000}
+{"completed_samples": 11875000, "event": "progress", "hits": 9325457, "pid": 1, "timestamp": 1797997539.823951, "total_samples": 20000000}
+{"completed_samples": 12187500, "event": "progress", "hits": 9571115, "pid": 1, "timestamp": 1797997539.8413494, "total_samples": 20000000}
+{"completed_samples": 12500000, "event": "progress", "hits": 9816787, "pid": 1, "timestamp": 1797997539.8816252, "total_samples": 20000000}
+{"completed_samples": 12812500, "event": "progress", "hits": 10062294, "pid": 1, "timestamp": 1797997539.9443517, "total_samples": 20000000}
+{"completed_samples": 13125000, "event": "progress", "hits": 10308080, "pid": 1, "timestamp": 1797997539.974706, "total_samples": 20000000}
+{"completed_samples": 13437500, "event": "progress", "hits": 10553299, "pid": 1, "timestamp": 1797997540.0021422, "total_samples": 20000000}
+{"completed_samples": 13750000, "event": "progress", "hits": 10798618, "pid": 1, "timestamp": 1797997540.0526514, "total_samples": 20000000}
+{"completed_samples": 14062500, "event": "progress", "hits": 11044024, "pid": 1, "timestamp": 1797997540.1126385, "total_samples": 20000000}
+{"completed_samples": 14375000, "event": "progress", "hits": 11289475, "pid": 1, "timestamp": 1797997540.142025, "total_samples": 20000000}
+{"completed_samples": 14687500, "event": "progress", "hits": 11534729, "pid": 1, "timestamp": 1797997540.161775, "total_samples": 20000000}
+{"completed_samples": 15000000, "event": "progress", "hits": 11779851, "pid": 1, "timestamp": 1797997540.2109222, "total_samples": 20000000}
+{"completed_samples": 15312500, "event": "progress", "hits": 12025007, "pid": 1, "timestamp": 1797997540.2678623, "total_samples": 20000000}
+{"completed_samples": 15625000, "event": "progress", "hits": 12270592, "pid": 1, "timestamp": 1797997540.3133829, "total_samples": 20000000}
+{"completed_samples": 15937500, "event": "progress", "hits": 12516352, "pid": 1, "timestamp": 1797997540.3280952, "total_samples": 20000000}
+{"completed_samples": 16250000, "event": "progress", "hits": 12761897, "pid": 1, "timestamp": 1797997540.3424885, "total_samples": 20000000}
+{"completed_samples": 16562500, "event": "progress", "hits": 13007428, "pid": 1, "timestamp": 1797997540.4041643, "total_samples": 20000000}
+{"completed_samples": 16875000, "event": "progress", "hits": 13252847, "pid": 1, "timestamp": 1797997540.4506054, "total_samples": 20000000}
+{"completed_samples": 17187500, "event": "progress", "hits": 13498286, "pid": 1, "timestamp": 1797997540.4948335, "total_samples": 20000000}
+{"completed_samples": 17500000, "event": "progress", "hits": 13744016, "pid": 1, "timestamp": 1797997540.5188591, "total_samples": 20000000}
+{"completed_samples": 17812500, "event": "progress", "hits": 13989717, "pid": 1, "timestamp": 1797997540.536428, "total_samples": 20000000}
+{"completed_samples": 18125000, "event": "progress", "hits": 14234975, "pid": 1, "timestamp": 1797997540.5899346, "total_samples": 20000000}
+{"completed_samples": 18437500, "event": "progress", "hits": 14480637, "pid": 1, "timestamp": 1797997540.6572294, "total_samples": 20000000}
+{"completed_samples": 18750000, "event": "progress", "hits": 14726093, "pid": 1, "timestamp": 1797997540.663967, "total_samples": 20000000}
+{"completed_samples": 19062500, "event": "progress", "hits": 14971730, "pid": 1, "timestamp": 1797997540.6733277, "total_samples": 20000000}
+{"completed_samples": 19375000, "event": "progress", "hits": 15217061, "pid": 1, "timestamp": 1797997540.7416534, "total_samples": 20000000}
+{"completed_samples": 19687500, "event": "progress", "hits": 15463078, "pid": 1, "timestamp": 1797997540.8093061, "total_samples": 20000000}
+{"completed_samples": 20000000, "event": "progress", "hits": 15708691, "pid": 1, "timestamp": 1797997540.8130114, "total_samples": 20000000}
+{"elapsed_seconds": 3.814381289999801, "estimate": 3.1417382, "event": "simulation_finished", "pid": 1, "timestamp": 1797997540.8186033}

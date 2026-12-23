@@ -1,0 +1,15 @@
+
+[2026-12-23T00:45:29-03:00]
+container=assessment-evidence-20261223T034509Z cpu=82.50% memory=24.62MiB / 1GiB pids=1
+
+[2026-12-23T00:45:31-03:00]
+container=assessment-evidence-20261223T034509Z cpu=99.70% memory=24.34MiB / 1GiB pids=1
+
+[2026-12-23T00:45:34-03:00]
+container=assessment-evidence-20261223T034509Z cpu=99.40% memory=24.31MiB / 1GiB pids=1
+
+[2026-12-23T00:45:37-03:00]
+container=assessment-evidence-20261223T034509Z cpu=389.89% memory=111.8MiB / 1GiB pids=10
+
+[2026-12-23T00:45:40-03:00]
+container=assessment-evidence-20261223T034509Z cpu=0.00% memory=0B / 0B pids=0
