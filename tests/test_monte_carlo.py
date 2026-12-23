@@ -1,10 +1,12 @@
 import json
+import os
 import subprocess
 import sys
 from pathlib import Path
 
 import pytest
 
+from assessment.evidence import _pipeline_and_signal_facts, _proc_entries
 from assessment.monte_carlo import run_parallel, run_serial
 
 
@@ -16,6 +18,20 @@ def test_module_entrypoint_runs() -> None:
         text=True,
     )
     assert '"mode": "serial"' in result.stdout
+
+
+def test_evidence_collector_observes_processes_and_safe_signals() -> None:
+    processes = _proc_entries()
+    assert any(process["pid"] == os.getpid() for process in processes)
+
+    evidence = _pipeline_and_signal_facts()
+    pipeline = evidence["pipeline"]
+    assert isinstance(pipeline, dict)
+    assert pipeline["filtered_output"] == "error: sample\n"
+    signals = evidence["signals"]
+    assert isinstance(signals, list)
+    assert "T" in signals[0]["observed"]
+    assert [item["signal"] for item in signals] == ["SIGSTOP", "SIGCONT", "SIGTERM"]
 
 
 def test_serial_is_deterministic() -> None:
