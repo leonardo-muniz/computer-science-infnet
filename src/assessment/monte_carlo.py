@@ -12,6 +12,8 @@ import time
 from dataclasses import asdict, dataclass
 from pathlib import Path
 
+_LOG_LOCK = threading.Lock()
+
 
 @dataclass(frozen=True, slots=True)
 class SimulationResult:
@@ -26,7 +28,7 @@ class SimulationResult:
     monitor_tasks: int
 
 
-def _count_hits(args: tuple[int, int, int]) -> int:
+def _count_hits(args: tuple[int, int, int]) -> tuple[int, int]:
     samples, seed, _task_id = args
     rng = random.Random(seed)
     hits = 0
@@ -34,14 +36,15 @@ def _count_hits(args: tuple[int, int, int]) -> int:
         x = rng.uniform(-1.0, 1.0)
         y = rng.uniform(-1.0, 1.0)
         hits += x * x + y * y <= 1.0
-    return hits
+    return samples, hits
 
 
 def _write_log(path: Path, event: str, **fields: object) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    record = {"timestamp": time.time(), "pid": os.getpid(), "event": event, **fields}
-    with path.open("a", encoding="utf-8") as handle:
-        handle.write(json.dumps(record, sort_keys=True) + "\n")
+    with _LOG_LOCK:
+        record = {"timestamp": time.time(), "pid": os.getpid(), "event": event, **fields}
+        with path.open("a", encoding="utf-8") as handle:
+            handle.write(json.dumps(record, sort_keys=True) + "\n")
 
 
 async def _monitor_task(task_id: int, log_file: Path) -> int:
@@ -74,7 +77,7 @@ def run_serial(samples: int, *, seed: int = 42) -> SimulationResult:
     if samples <= 0:
         raise ValueError("samples must be positive")
     started = time.perf_counter()
-    hits = _count_hits((samples, seed, 0))
+    _, hits = _count_hits((samples, seed, 0))
     return SimulationResult(
         "serial", samples, hits, 4.0 * hits / samples,
         time.perf_counter() - started, 1, 1, samples, 0
@@ -107,11 +110,21 @@ def run_parallel(
     )
     monitor = threading.Thread(target=_monitor_thread, args=(monitor_tasks, log_file), daemon=True)
     monitor.start()
+    completed_samples = 0
+    hits = 0
     context = mp.get_context("spawn")
     with context.Pool(processes=workers) as pool:
-        hits = sum(pool.imap_unordered(_count_hits, tasks))
+        for chunk_samples, chunk_hits in pool.imap_unordered(_count_hits, tasks):
+            completed_samples += chunk_samples
+            hits += chunk_hits
+            _write_log(
+                log_file,
+                "progress",
+                completed_samples=completed_samples,
+                total_samples=samples,
+                hits=hits,
+            )
     monitor.join()
-    _write_log(log_file, "progress", completed_samples=samples, hits=hits)
     elapsed = time.perf_counter() - started
     estimate = 4.0 * hits / samples
     _write_log(log_file, "simulation_finished", elapsed_seconds=elapsed, estimate=estimate)
