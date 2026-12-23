@@ -24,18 +24,27 @@ All runtime evidence, process identifiers, timings, CPU usage, memory usage, and
 ├── .github/
 │   └── workflows/
 │       └── ci.yml
+├── docs/
+│   └── evidence-collection.md
 ├── notebooks/
 │   └── assessment_linux_parallelism.ipynb
+├── scripts/
+│   └── collect_docker_evidence.sh
 ├── src/
 │   └── assessment/
 │       ├── __init__.py
+│       ├── __main__.py
 │       ├── cli.py
+│       ├── evidence.py
 │       └── monte_carlo.py
 ├── tests/
 │   └── test_monte_carlo.py
 └── logs/
     └── .gitkeep
 ```
+
+The Docker evidence collector writes timestamped reports and raw results under
+`evidence/docker-<UTC timestamp>/`.
 
 ## Exercises
 
@@ -195,10 +204,6 @@ The output is written to `evidence/docker-<UTC timestamp>/`. See
 [docs/evidence-collection.md](./docs/evidence-collection.md) for the generated
 files, configuration options, and the important distinction between
 container-scoped observations and host/WSL evidence.
-
-## Evidence
-
-
 
 ## Author
 
