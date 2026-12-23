@@ -182,6 +182,20 @@ docker top assessment-parallel -eo pid,ppid,stat,pcpu,pmem,comm,args
 docker logs -f assessment-parallel
 ```
 
+### Automated Docker evidence collection
+
+To generate a timestamped report, JSONL observations, Monte Carlo comparison,
+and Docker process/resource snapshots:
+
+```bash
+./scripts/collect_docker_evidence.sh
+```
+
+The output is written to `evidence/docker-<UTC timestamp>/`. See
+[docs/evidence-collection.md](./docs/evidence-collection.md) for the generated
+files, configuration options, and the important distinction between
+container-scoped observations and host/WSL evidence.
+
 ## Evidence
 
 
