@@ -1,3 +1,4 @@
+import json
 import subprocess
 import sys
 from pathlib import Path
@@ -30,7 +31,11 @@ def test_parallel_writes_log_and_counts_samples(tmp_path: Path) -> None:
     assert result.samples == 2_000
     assert 0.0 < result.estimate < 4.0
     assert log.exists()
-    assert "simulation_finished" in log.read_text(encoding="utf-8")
+    records = [json.loads(line) for line in log.read_text(encoding="utf-8").splitlines()]
+    progress = [record for record in records if record["event"] == "progress"]
+    assert len(progress) == 4
+    assert progress[-1]["completed_samples"] == 2_000
+    assert any(record["event"] == "simulation_finished" for record in records)
 
 
 def test_invalid_configuration() -> None:
