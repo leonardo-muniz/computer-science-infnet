@@ -129,6 +129,7 @@ python -m mypy src
 Run the serial and parallel comparison:
 
 ```bash
+# Run from the repository root so the log is written under ./logs.
 python -m assessment \
   --mode compare \
   --samples 2000000 \
